@@ -56,23 +56,6 @@ code without handing over the secret.
 Self-hosted BTC and LTC payments. A fresh wallet per order, polling and webhook
 confirmation, keys encrypted at rest.
 
-**aperture** · private
-Personal visual media index: anime, illustration, photography, GIFs, short
-video. Hand-written CSS, hand-drawn SVG icons, one normalised model across more
-than 20 provider APIs.
-
-**PhinxzMovies** · private
-Movie and TV catalogue with library, favourites, continue watching, and a player
-flow. Vanilla JS front end on Express and SQLite.
-
-**[Nexis](https://github.com/PixelledCat/Nexis)** · public
-Hypixel helper mod on Fabric. Early.
-
-**Autometa** · private
-Six page site on AI, made for a school expo.
-
-**Game-1** · private
-Unity URP sample project, used for learning.
 
 ## Stack
 
@@ -84,4 +67,4 @@ Unity URP sample project, used for learning.
 
 ## Contact
 
-Discord: `phinx.acc4`
+Discord: `phinx.acc5`
